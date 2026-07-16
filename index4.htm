@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="number"placeholder="Bal daxil edin" id="bal">
+    <button onclick="ntc()">Toplam</button>
+    <span id="res"></span>
+
+<script>
+let bal = document.getElementById("bal");
+let res = document.getElementById("res");
+function ntc() {
+    let s = Number(bal.value);
+    res.innerHTML =
+        s >= 90 ? "A" :
+        s >= 80 ? "B" :
+        s >= 70 ? "C" :
+        "F";
+}
+</script>
+</body>
+</html>

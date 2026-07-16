@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="number" id="il">
+    <button onclick="ntc()">Yoxla</button>
+    <span id="res"></span>
+<script>
+    let il = document.getElementById("il");
+    let res = document.getElementById("res");
+
+    function ntc() {
+    let y = Number(il.value);
+    res.innerHTML = (y % 4 == 0 && y % 100 != 0) || y % 400 == 0 ? "Leap Year" : "Not Leap Year";
+}
+</script>
+</body>
+</html>
